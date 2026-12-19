@@ -1,16 +1,27 @@
-## Hi there 👋
+# Good evening, I'm AngelaPattersonEP60
 
-<!--
-**AngelaPattersonEP60/AngelaPattersonEP60** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data scientist. Programmer by day, tinkerer by night.
 
-Here are some ideas to get you started:
+### A few things about me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Learning English and Danish
+- 🔭 Currently building my dotfiles
+- 📍 Based in Haifa
+
+### Things I build with
+
+- Python
+- Python & PyTorch
+- PHP
+- Dart
+- Python & Flask
+- Julia
+- Elixir
+
+### Interests
+
+- debugging
+- CSS
+- clean code
+
+_Thanks for reading — feel free to look around._
